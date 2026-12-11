@@ -379,6 +379,11 @@ h3 { font-size: 22px; line-height: 1.25; letter-spacing: -.015em; font-weight: 6
 .plugin h3 { font-size: 18px; margin-bottom: 6px; }
 .plugin p { color: var(--muted); font-size: 14.5px; line-height: 1.5; }
 .plugin .link-arrow { margin-top: auto; padding-top: 12px; font-size: 14.5px; }
+.plugin-wide { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 18px; }
+.plugin-wide img { margin-bottom: 0; flex: none; }
+.plugin-wide .plugin-body { flex: 1; min-width: 0; }
+.plugin-wide .link-arrow { margin-top: 0; padding-top: 0; flex: none; }
+.plugin-badge { display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 650; vertical-align: 2px; color: #fff; background: linear-gradient(135deg, #3b6cff, #6f7bff); }
 .link-arrow { position: relative; display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; font-weight: 650; text-decoration: none; }
 .link-arrow svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform .25s var(--ease); }
 .link-arrow:hover svg { transform: translateX(5px); }
@@ -497,6 +502,9 @@ h3 { font-size: 22px; line-height: 1.25; letter-spacing: -.015em; font-weight: 6
   .story-step p { font-size: 16px; }
 
   .bento, .sec-grid, .dl-grid, .steps, .plugin-grid { grid-template-columns: 1fr; }
+  .plugin-wide { flex-direction: column; align-items: flex-start; gap: 0; }
+  .plugin-wide img { margin-bottom: 12px; }
+  .plugin-wide .link-arrow { margin-top: auto; padding-top: 12px; }
   .tile-wide { grid-column: auto; display: block; }
   .agents, .switches { min-width: 0; margin-top: 18px; }
   .steps::before, .steps::after { display: none; }
